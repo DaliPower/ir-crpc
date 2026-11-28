@@ -1,0 +1,33 @@
+cff-version: 1.2.0
+message: "If you use IR-CRPC, please cite the associated paper below."
+title: "IR-CRPC: Integrated Risk-Oriented Coordinated Reactive Power Control"
+type: software
+authors:
+  - family-names: Song
+    given-names: Xiaolong
+  - family-names: Wu
+    given-names: Yangyang
+  - family-names: Mu
+    given-names: Runzhi
+  - family-names: Yang
+    given-names: Ying
+  - family-names: Zhang
+    given-names: Haoli
+repository-code: "https://github.com/DaliPower/ir-crpc"
+preferred-citation:
+  type: article
+  title: "Integrated Risk-Oriented Coordinated Reactive Power Control for High-Penetration Photovoltaic Distribution Networks"
+  authors:
+    - family-names: Song
+      given-names: Xiaolong
+    - family-names: Wu
+      given-names: Yangyang
+    - family-names: Mu
+      given-names: Runzhi
+    - family-names: Yang
+      given-names: Ying
+    - family-names: Zhang
+      given-names: Haoli
+  journal: "IEEE Access"
+  year: 2026
+  notes: "Accepted for publication on 26 November 2026. DOI, volume and pages are pending."

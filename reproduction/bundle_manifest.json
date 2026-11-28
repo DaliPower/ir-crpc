@@ -1,0 +1,304 @@
+{
+  "schema": 1,
+  "purpose": "Unchanged historical evidence required by the accepted article formal plan; relocation does not rerun development or training.",
+  "original_plan": {
+    "file": "original_formal_plan.json",
+    "sha256": "2eec48d8c507fb2c6bfed7fbdaa9e776c9662d0835fbb767be1bd3a102115409",
+    "plan_sha256": "313da7791fd9592b1a2c7ef39492f379347cf3ebbdef9d52ee7d4453bb7145d5"
+  },
+  "source_archive": "Access-2026-52275_Supplementary_Material.zip:source_snapshots/training.zip",
+  "training_source_zip": {
+    "file": "training.zip",
+    "sha256": "7a9f8f99f5ae8d54e786afdce5012f4b2fd2cb87f634274eccc733bde97346ee"
+  },
+  "artifacts": [
+    {
+      "original_path": "C:\\Users\\ziwen\\Desktop\\DONG\\MAPDN-main\\.worktrees\\revision-access-41572\\exp\\revision_access_41572\\development_v02\\d01\\derived_B2__case141_3min_final__seed100\\training_result.json",
+      "file": "artifacts/b84531d9a1fb6b5bb29c7afc59d2f2a3d3b6aec6d141172cb9376640352cbcd6.json",
+      "sha256": "b84531d9a1fb6b5bb29c7afc59d2f2a3d3b6aec6d141172cb9376640352cbcd6",
+      "bytes": 5679
+    },
+    {
+      "original_path": "C:\\Users\\ziwen\\Desktop\\DONG\\MAPDN-main\\.worktrees\\revision-access-41572\\exp\\revision_access_41572\\development_v02\\d01\\derived_B2__case141_3min_final__seed101\\training_result.json",
+      "file": "artifacts/042de02a46f908c23008ffde457d2a68c67823b924399d916fdd56cccd9b2648.json",
+      "sha256": "042de02a46f908c23008ffde457d2a68c67823b924399d916fdd56cccd9b2648",
+      "bytes": 5616
+    },
+    {
+      "original_path": "C:\\Users\\ziwen\\Desktop\\DONG\\MAPDN-main\\.worktrees\\revision-access-41572\\exp\\revision_access_41572\\development_v02\\d01\\derived_B2__case141_3min_final__seed102\\training_result.json",
+      "file": "artifacts/748bd31aa06f72ef20be1bffb3bd9ea1e2315b7c335d980e1e01081c40e6a2bc.json",
+      "sha256": "748bd31aa06f72ef20be1bffb3bd9ea1e2315b7c335d980e1e01081c40e6a2bc",
+      "bytes": 5645
+    },
+    {
+      "original_path": "C:\\Users\\ziwen\\Desktop\\DONG\\MAPDN-main\\.worktrees\\revision-access-41572\\exp\\revision_access_41572\\development_v02\\d01\\derived_B2__case33_3min_final__seed100\\training_result.json",
+      "file": "artifacts/16b020e0a97c3a195a333b763d426516e35b63d7b0708c641ce033075d377b54.json",
+      "sha256": "16b020e0a97c3a195a333b763d426516e35b63d7b0708c641ce033075d377b54",
+      "bytes": 4419
+    },
+    {
+      "original_path": "C:\\Users\\ziwen\\Desktop\\DONG\\MAPDN-main\\.worktrees\\revision-access-41572\\exp\\revision_access_41572\\development_v02\\d01\\derived_B2__case33_3min_final__seed101\\training_result.json",
+      "file": "artifacts/0c716b6bdde63fd79b159035855fa957e65fbe206b2c0fc5986dd05b5e8d4fae.json",
+      "sha256": "0c716b6bdde63fd79b159035855fa957e65fbe206b2c0fc5986dd05b5e8d4fae",
+      "bytes": 4408
+    },
+    {
+      "original_path": "C:\\Users\\ziwen\\Desktop\\DONG\\MAPDN-main\\.worktrees\\revision-access-41572\\exp\\revision_access_41572\\development_v02\\d01\\derived_B2__case33_3min_final__seed102\\training_result.json",
+      "file": "artifacts/90b3de6925bfe897598a4337da3564dcbadc2fd2ef44527df7a9c370448842db.json",
+      "sha256": "90b3de6925bfe897598a4337da3564dcbadc2fd2ef44527df7a9c370448842db",
+      "bytes": 4457
+    },
+    {
+      "original_path": "C:\\Users\\ziwen\\Desktop\\DONG\\MAPDN-main\\.worktrees\\revision-access-41572\\exp\\revision_access_41572\\development_v02\\d01\\facmaddpg_B2__case141_3min_final__seed100\\training_result.json",
+      "file": "artifacts/4689e4ab32af1f2afdd83a0a50c951be50c7e8f930a851327f7647336a3c67be.json",
+      "sha256": "4689e4ab32af1f2afdd83a0a50c951be50c7e8f930a851327f7647336a3c67be",
+      "bytes": 5694
+    },
+    {
+      "original_path": "C:\\Users\\ziwen\\Desktop\\DONG\\MAPDN-main\\.worktrees\\revision-access-41572\\exp\\revision_access_41572\\development_v02\\d01\\facmaddpg_B2__case141_3min_final__seed101\\training_result.json",
+      "file": "artifacts/b9daf486627e649d0b847773d91dbb719121932a1ebec7765873af447dc5026e.json",
+      "sha256": "b9daf486627e649d0b847773d91dbb719121932a1ebec7765873af447dc5026e",
+      "bytes": 5148
+    },
+    {
+      "original_path": "C:\\Users\\ziwen\\Desktop\\DONG\\MAPDN-main\\.worktrees\\revision-access-41572\\exp\\revision_access_41572\\development_v02\\d01\\facmaddpg_B2__case141_3min_final__seed102\\training_result.json",
+      "file": "artifacts/fcd6091657ebbe659fbb943ec8635f43754e3641c29cc400c2ec917823180598.json",
+      "sha256": "fcd6091657ebbe659fbb943ec8635f43754e3641c29cc400c2ec917823180598",
+      "bytes": 5656
+    },
+    {
+      "original_path": "C:\\Users\\ziwen\\Desktop\\DONG\\MAPDN-main\\.worktrees\\revision-access-41572\\exp\\revision_access_41572\\development_v02\\d01\\facmaddpg_B2__case33_3min_final__seed100\\training_result.json",
+      "file": "artifacts/d4e210fc749302ff5a6e51b78b30111ba7a87d532886b38f9b8c0517f87f287f.json",
+      "sha256": "d4e210fc749302ff5a6e51b78b30111ba7a87d532886b38f9b8c0517f87f287f",
+      "bytes": 4062
+    },
+    {
+      "original_path": "C:\\Users\\ziwen\\Desktop\\DONG\\MAPDN-main\\.worktrees\\revision-access-41572\\exp\\revision_access_41572\\development_v02\\d01\\facmaddpg_B2__case33_3min_final__seed101\\training_result.json",
+      "file": "artifacts/3896f63faf77f424754dc9b8a6e79cac8207ca4eae51c4f3daea42e0cef15dbd.json",
+      "sha256": "3896f63faf77f424754dc9b8a6e79cac8207ca4eae51c4f3daea42e0cef15dbd",
+      "bytes": 4592
+    },
+    {
+      "original_path": "C:\\Users\\ziwen\\Desktop\\DONG\\MAPDN-main\\.worktrees\\revision-access-41572\\exp\\revision_access_41572\\development_v02\\d01\\facmaddpg_B2__case33_3min_final__seed102\\training_result.json",
+      "file": "artifacts/74fb95fd4585fca6239870e12dd280bc0e4d8b65deca0429619ea90870408e12.json",
+      "sha256": "74fb95fd4585fca6239870e12dd280bc0e4d8b65deca0429619ea90870408e12",
+      "bytes": 4465
+    },
+    {
+      "original_path": "C:\\Users\\ziwen\\Desktop\\DONG\\MAPDN-main\\.worktrees\\revision-access-41572\\exp\\revision_access_41572\\development_v02\\d01\\maddpg_B2__case141_3min_final__seed100\\training_result.json",
+      "file": "artifacts/e2cf29284d441676ff19e2087fdaec9a665571e58c917aec202c62a098648053.json",
+      "sha256": "e2cf29284d441676ff19e2087fdaec9a665571e58c917aec202c62a098648053",
+      "bytes": 5603
+    },
+    {
+      "original_path": "C:\\Users\\ziwen\\Desktop\\DONG\\MAPDN-main\\.worktrees\\revision-access-41572\\exp\\revision_access_41572\\development_v02\\d01\\maddpg_B2__case141_3min_final__seed101\\training_result.json",
+      "file": "artifacts/c0d8d2a7582799b03164ac47e5978ce22032f1026756d77e2a0cd6edee843089.json",
+      "sha256": "c0d8d2a7582799b03164ac47e5978ce22032f1026756d77e2a0cd6edee843089",
+      "bytes": 5677
+    },
+    {
+      "original_path": "C:\\Users\\ziwen\\Desktop\\DONG\\MAPDN-main\\.worktrees\\revision-access-41572\\exp\\revision_access_41572\\development_v02\\d01\\maddpg_B2__case141_3min_final__seed102\\training_result.json",
+      "file": "artifacts/7020e57f5443959d28e3323ec9f824c61c7937859f83ba658e0319a7a03a7f3d.json",
+      "sha256": "7020e57f5443959d28e3323ec9f824c61c7937859f83ba658e0319a7a03a7f3d",
+      "bytes": 5649
+    },
+    {
+      "original_path": "C:\\Users\\ziwen\\Desktop\\DONG\\MAPDN-main\\.worktrees\\revision-access-41572\\exp\\revision_access_41572\\development_v02\\d01\\maddpg_B2__case33_3min_final__seed100\\training_result.json",
+      "file": "artifacts/512a21f5b298c11bda57c7579459a50a0cdc8fc799b0c357c98774e86ba8d6a1.json",
+      "sha256": "512a21f5b298c11bda57c7579459a50a0cdc8fc799b0c357c98774e86ba8d6a1",
+      "bytes": 4379
+    },
+    {
+      "original_path": "C:\\Users\\ziwen\\Desktop\\DONG\\MAPDN-main\\.worktrees\\revision-access-41572\\exp\\revision_access_41572\\development_v02\\d01\\maddpg_B2__case33_3min_final__seed101\\training_result.json",
+      "file": "artifacts/e6b2164a4acc9b495f3aa8e1e631f2e75c113b294b4e66e225c7fc81508a7648.json",
+      "sha256": "e6b2164a4acc9b495f3aa8e1e631f2e75c113b294b4e66e225c7fc81508a7648",
+      "bytes": 4458
+    },
+    {
+      "original_path": "C:\\Users\\ziwen\\Desktop\\DONG\\MAPDN-main\\.worktrees\\revision-access-41572\\exp\\revision_access_41572\\development_v02\\d01\\maddpg_B2__case33_3min_final__seed102\\training_result.json",
+      "file": "artifacts/d7e4d03da6f02966feb63c71441c521fdc0409352938a77ca509d1d8cff0e2f0.json",
+      "sha256": "d7e4d03da6f02966feb63c71441c521fdc0409352938a77ca509d1d8cff0e2f0",
+      "bytes": 4459
+    },
+    {
+      "original_path": "C:\\Users\\ziwen\\Desktop\\DONG\\MAPDN-main\\.worktrees\\revision-access-41572\\exp\\revision_access_41572\\development_v02\\d01\\mappo_B2__case141_3min_final__seed100\\training_result.json",
+      "file": "artifacts/7f9ce16ba98b288ca569d3be438e20342f8275de80514163b8b1a68af77b9704.json",
+      "sha256": "7f9ce16ba98b288ca569d3be438e20342f8275de80514163b8b1a68af77b9704",
+      "bytes": 5678
+    },
+    {
+      "original_path": "C:\\Users\\ziwen\\Desktop\\DONG\\MAPDN-main\\.worktrees\\revision-access-41572\\exp\\revision_access_41572\\development_v02\\d01\\mappo_B2__case141_3min_final__seed101\\training_result.json",
+      "file": "artifacts/12bb72844b4e12af6f7cdb848778c3dcbd0e0d88f6850938626bd338a561af4f.json",
+      "sha256": "12bb72844b4e12af6f7cdb848778c3dcbd0e0d88f6850938626bd338a561af4f",
+      "bytes": 5638
+    },
+    {
+      "original_path": "C:\\Users\\ziwen\\Desktop\\DONG\\MAPDN-main\\.worktrees\\revision-access-41572\\exp\\revision_access_41572\\development_v02\\d01\\mappo_B2__case141_3min_final__seed102\\training_result.json",
+      "file": "artifacts/5d7fe53980e8d1dbd2b9af85292a4ca8dbc5555a98bd1eb639ab1010ccdb2652.json",
+      "sha256": "5d7fe53980e8d1dbd2b9af85292a4ca8dbc5555a98bd1eb639ab1010ccdb2652",
+      "bytes": 5640
+    },
+    {
+      "original_path": "C:\\Users\\ziwen\\Desktop\\DONG\\MAPDN-main\\.worktrees\\revision-access-41572\\exp\\revision_access_41572\\development_v02\\d01\\mappo_B2__case33_3min_final__seed100\\training_result.json",
+      "file": "artifacts/f64d9a99cc13f60fa250806d559830dde58e3115a681e8fd49d06f54920c57bd.json",
+      "sha256": "f64d9a99cc13f60fa250806d559830dde58e3115a681e8fd49d06f54920c57bd",
+      "bytes": 4390
+    },
+    {
+      "original_path": "C:\\Users\\ziwen\\Desktop\\DONG\\MAPDN-main\\.worktrees\\revision-access-41572\\exp\\revision_access_41572\\development_v02\\d01\\mappo_B2__case33_3min_final__seed101\\training_result.json",
+      "file": "artifacts/83a4d497d160872b7d546ab0d57daa0eeb1914f43d487a180aa656b63b91546d.json",
+      "sha256": "83a4d497d160872b7d546ab0d57daa0eeb1914f43d487a180aa656b63b91546d",
+      "bytes": 4410
+    },
+    {
+      "original_path": "C:\\Users\\ziwen\\Desktop\\DONG\\MAPDN-main\\.worktrees\\revision-access-41572\\exp\\revision_access_41572\\development_v02\\d01\\mappo_B2__case33_3min_final__seed102\\training_result.json",
+      "file": "artifacts/08e9dd0145d0a9fa05f7a1d4dd1985f882260ea6cd9ad30945e17287e671ad95.json",
+      "sha256": "08e9dd0145d0a9fa05f7a1d4dd1985f882260ea6cd9ad30945e17287e671ad95",
+      "bytes": 4415
+    },
+    {
+      "original_path": "C:\\Users\\ziwen\\Desktop\\DONG\\MAPDN-main\\.worktrees\\revision-access-41572\\exp\\revision_access_41572\\development_v02\\d01\\reference_B2__case141_3min_final__seed100\\training_result.json",
+      "file": "artifacts/8403657b52cfe76c56c3e0495df9bdeb5b4fb15c3a42797f2cae0d2be428bc93.json",
+      "sha256": "8403657b52cfe76c56c3e0495df9bdeb5b4fb15c3a42797f2cae0d2be428bc93",
+      "bytes": 5691
+    },
+    {
+      "original_path": "C:\\Users\\ziwen\\Desktop\\DONG\\MAPDN-main\\.worktrees\\revision-access-41572\\exp\\revision_access_41572\\development_v02\\d01\\reference_B2__case141_3min_final__seed101\\training_result.json",
+      "file": "artifacts/7fa229b8dc2236980b1fb5896161b4768d5544cca3b3ed0e865bd0f47d39ec47.json",
+      "sha256": "7fa229b8dc2236980b1fb5896161b4768d5544cca3b3ed0e865bd0f47d39ec47",
+      "bytes": 5633
+    },
+    {
+      "original_path": "C:\\Users\\ziwen\\Desktop\\DONG\\MAPDN-main\\.worktrees\\revision-access-41572\\exp\\revision_access_41572\\development_v02\\d01\\reference_B2__case141_3min_final__seed102\\training_result.json",
+      "file": "artifacts/9b579a322929d3de8d1d7e7774900e1048ac1d00f206503081bb1f74405d575d.json",
+      "sha256": "9b579a322929d3de8d1d7e7774900e1048ac1d00f206503081bb1f74405d575d",
+      "bytes": 5689
+    },
+    {
+      "original_path": "C:\\Users\\ziwen\\Desktop\\DONG\\MAPDN-main\\.worktrees\\revision-access-41572\\exp\\revision_access_41572\\development_v02\\d01\\reference_B2__case33_3min_final__seed100\\training_result.json",
+      "file": "artifacts/7f361369feaffe1c90bf086d15cca961c9c79b214ff7a9d70a6218d715632fb1.json",
+      "sha256": "7f361369feaffe1c90bf086d15cca961c9c79b214ff7a9d70a6218d715632fb1",
+      "bytes": 4468
+    },
+    {
+      "original_path": "C:\\Users\\ziwen\\Desktop\\DONG\\MAPDN-main\\.worktrees\\revision-access-41572\\exp\\revision_access_41572\\development_v02\\d01\\reference_B2__case33_3min_final__seed101\\training_result.json",
+      "file": "artifacts/1cfd8dadf78865103e7959f0405eddd9ea7ceda496eb2fb2d77b5ce3f53500ce.json",
+      "sha256": "1cfd8dadf78865103e7959f0405eddd9ea7ceda496eb2fb2d77b5ce3f53500ce",
+      "bytes": 4467
+    },
+    {
+      "original_path": "C:\\Users\\ziwen\\Desktop\\DONG\\MAPDN-main\\.worktrees\\revision-access-41572\\exp\\revision_access_41572\\development_v02\\d01\\reference_B2__case33_3min_final__seed102\\training_result.json",
+      "file": "artifacts/73caeb137e4b480aeb1dcc5c3e7be1aa92a2387a2820fc91f4dfeb7a0329d2a9.json",
+      "sha256": "73caeb137e4b480aeb1dcc5c3e7be1aa92a2387a2820fc91f4dfeb7a0329d2a9",
+      "bytes": 4472
+    },
+    {
+      "original_path": "C:\\Users\\ziwen\\Desktop\\DONG\\MAPDN-main\\.worktrees\\revision-access-41572\\exp\\revision_access_41572\\diagnostics\\actual_training_failure_diagnostics_01\\diagnostics.json",
+      "file": "artifacts/79c27a0b303fdad5142b9b47d9449629d45d056c7acf9570d8598b464b324252.json",
+      "sha256": "79c27a0b303fdad5142b9b47d9449629d45d056c7acf9570d8598b464b324252",
+      "bytes": 88400
+    },
+    {
+      "original_path": "C:\\Users\\ziwen\\Desktop\\DONG\\MAPDN-main\\.worktrees\\revision-access-41572\\exp\\revision_access_41572\\diagnostics\\foundation_02_same_state_02\\diagnostics.json",
+      "file": "artifacts/8c2f1aec0d065a2001a97914540026f1f2aef8cf13847ade8a94e98a251128b6.json",
+      "sha256": "8c2f1aec0d065a2001a97914540026f1f2aef8cf13847ade8a94e98a251128b6",
+      "bytes": 259249
+    },
+    {
+      "original_path": "C:\\Users\\ziwen\\Desktop\\DONG\\MAPDN-main\\.worktrees\\revision-access-41572\\exp\\revision_access_41572\\diagnostics\\resume_integration_v02\\resume_integration_result.json",
+      "file": "artifacts/f3b97816f977221899d9bdbe3f578e74526587c4b04a2758bb9d6df6c4f879c5.json",
+      "sha256": "f3b97816f977221899d9bdbe3f578e74526587c4b04a2758bb9d6df6c4f879c5",
+      "bytes": 8633
+    },
+    {
+      "original_path": "C:\\Users\\ziwen\\Desktop\\DONG\\MAPDN-main\\.worktrees\\revision-access-41572\\exp\\revision_access_41572\\protocol\\source_snapshots\\development_02_revision.json",
+      "file": "artifacts/557437c7be1b0f83d41d7287a4e386cbad3598d4611081c9885045b95bed7dd9.json",
+      "sha256": "557437c7be1b0f83d41d7287a4e386cbad3598d4611081c9885045b95bed7dd9",
+      "bytes": 20024
+    },
+    {
+      "original_path": "C:\\Users\\ziwen\\Desktop\\DONG\\MAPDN-main\\.worktrees\\revision-access-41572\\exp\\revision_access_41572\\workflows\\continuation_v02_io_recovery\\stages\\gate\\a0001\\runtime_budget_evidence.json",
+      "file": "artifacts/b0bd18872c06d22a3f49b513d8cfcc4fe35d4cdba7c5f16d15590930431bbaf4.json",
+      "sha256": "b0bd18872c06d22a3f49b513d8cfcc4fe35d4cdba7c5f16d15590930431bbaf4",
+      "bytes": 506
+    },
+    {
+      "original_path": "C:\\Users\\ziwen\\Desktop\\DONG\\MAPDN-main\\.worktrees\\revision-access-41572\\exp\\revision_access_41572\\workflows\\continuation_v02_io_recovery\\stages\\selection\\a0001\\result\\development_common_q_selection.json",
+      "file": "artifacts/451b8bb346f614cdf8bac2758dc6a05cac321291f02265d9d72c41e22ab2ae45.json",
+      "sha256": "451b8bb346f614cdf8bac2758dc6a05cac321291f02265d9d72c41e22ab2ae45",
+      "bytes": 487631
+    },
+    {
+      "original_path": "C:\\Users\\ziwen\\Desktop\\DONG\\MAPDN-main\\.worktrees\\revision-access-41572\\exp\\revision_access_41572\\workflows\\continuation_v02_io_recovery\\stages\\verification\\a0001\\verification.xml",
+      "file": "artifacts/17e00e65b13a20b1b0d8ad2feb8d743a42c30b7af3c1d2563e145b7358ccd3c1.xml",
+      "sha256": "17e00e65b13a20b1b0d8ad2feb8d743a42c30b7af3c1d2563e145b7358ccd3c1",
+      "bytes": 86468
+    },
+    {
+      "original_path": "C:\\Users\\ziwen\\Desktop\\DONG\\MAPDN-main\\.worktrees\\revision-access-41572\\exp\\revision_access_41572\\workflows\\continuation_v02_io_recovery\\stages\\verification\\a0001\\verification_source.json",
+      "file": "artifacts/e725be66da11dafbb19fa32235f681d9d993380d1a251ba35b85270cfb80364f.json",
+      "sha256": "e725be66da11dafbb19fa32235f681d9d993380d1a251ba35b85270cfb80364f",
+      "bytes": 20030
+    },
+    {
+      "original_path": "C:\\Users\\ziwen\\Desktop\\DONG\\MAPDN-main\\.worktrees\\revision-access-41572\\exp\\revision_access_41572\\protocol\\training_pool_bound_01\\case33_3min_final_pool.json",
+      "file": "artifacts/40a823222a797693c17c48ca1664387f5b20cefe57effb23e6fbc758481cb45d.json",
+      "sha256": "40a823222a797693c17c48ca1664387f5b20cefe57effb23e6fbc758481cb45d",
+      "bytes": 1015663
+    },
+    {
+      "original_path": "C:\\Users\\ziwen\\Desktop\\DONG\\MAPDN-main\\.worktrees\\revision-access-41572\\exp\\revision_access_41572\\protocol\\training_pool_01\\case33_3min_final_k0.5.json",
+      "file": "artifacts/22018bdb97f9576e8979594e504a6e8f73c12a85a0043f0931ea01f3ac5c88c4.json",
+      "sha256": "22018bdb97f9576e8979594e504a6e8f73c12a85a0043f0931ea01f3ac5c88c4",
+      "bytes": 2395192
+    },
+    {
+      "original_path": "C:\\Users\\ziwen\\Desktop\\DONG\\MAPDN-main\\.worktrees\\revision-access-41572\\exp\\revision_access_41572\\protocol\\training_pool_01\\case33_3min_final_k1.0.json",
+      "file": "artifacts/6ba48ea37e169a2970125a63397bf0bf09628565a7083a2b1aa6fa492703efee.json",
+      "sha256": "6ba48ea37e169a2970125a63397bf0bf09628565a7083a2b1aa6fa492703efee",
+      "bytes": 2423509
+    },
+    {
+      "original_path": "C:\\Users\\ziwen\\Desktop\\DONG\\MAPDN-main\\.worktrees\\revision-access-41572\\exp\\revision_access_41572\\protocol\\training_pool_01\\case33_3min_final_k1.5.json",
+      "file": "artifacts/58b5e6e48785d959ef055a27f1c83448db1ab4471c1c43e2874b5b18a8ef66f0.json",
+      "sha256": "58b5e6e48785d959ef055a27f1c83448db1ab4471c1c43e2874b5b18a8ef66f0",
+      "bytes": 2435515
+    },
+    {
+      "original_path": "C:\\Users\\ziwen\\Desktop\\DONG\\MAPDN-main\\.worktrees\\revision-access-41572\\exp\\revision_access_41572\\protocol\\training_pool_01\\case33_3min_final_pool.json",
+      "file": "artifacts/68f4db6f59fb6f7ad7dd3c43918dcbbf071d1629dbf8ab262d87fe028f29ff88.json",
+      "sha256": "68f4db6f59fb6f7ad7dd3c43918dcbbf071d1629dbf8ab262d87fe028f29ff88",
+      "bytes": 1013614
+    },
+    {
+      "original_path": "C:\\Users\\ziwen\\Desktop\\DONG\\MAPDN-main\\.worktrees\\revision-access-41572\\exp\\revision_access_41572\\protocol\\training_pool_bound_01\\case141_3min_final_pool.json",
+      "file": "artifacts/993f58e2904b561076650e42028221e1a3ec283667a7620f9f8cdf6ab78e6ee8.json",
+      "sha256": "993f58e2904b561076650e42028221e1a3ec283667a7620f9f8cdf6ab78e6ee8",
+      "bytes": 1038738
+    },
+    {
+      "original_path": "C:\\Users\\ziwen\\Desktop\\DONG\\MAPDN-main\\.worktrees\\revision-access-41572\\exp\\revision_access_41572\\protocol\\training_pool_01\\case141_3min_final_k0.5.json",
+      "file": "artifacts/e0cd43aee63f814afd4a067d19bd57a51b0d573427ffebb213bd0e43de5c80f5.json",
+      "sha256": "e0cd43aee63f814afd4a067d19bd57a51b0d573427ffebb213bd0e43de5c80f5",
+      "bytes": 2429901
+    },
+    {
+      "original_path": "C:\\Users\\ziwen\\Desktop\\DONG\\MAPDN-main\\.worktrees\\revision-access-41572\\exp\\revision_access_41572\\protocol\\training_pool_01\\case141_3min_final_k1.0.json",
+      "file": "artifacts/ed3c68f16c89aef547dce4f845c013da20901c09821b6e33375955b9613964e4.json",
+      "sha256": "ed3c68f16c89aef547dce4f845c013da20901c09821b6e33375955b9613964e4",
+      "bytes": 2446303
+    },
+    {
+      "original_path": "C:\\Users\\ziwen\\Desktop\\DONG\\MAPDN-main\\.worktrees\\revision-access-41572\\exp\\revision_access_41572\\protocol\\training_pool_01\\case141_3min_final_k1.5.json",
+      "file": "artifacts/aeedd2bcef2a8651ae2fc5b6acf8a4b7af94b286819b614879c52ab45e23bdac.json",
+      "sha256": "aeedd2bcef2a8651ae2fc5b6acf8a4b7af94b286819b614879c52ab45e23bdac",
+      "bytes": 2454553
+    },
+    {
+      "original_path": "C:\\Users\\ziwen\\Desktop\\DONG\\MAPDN-main\\.worktrees\\revision-access-41572\\exp\\revision_access_41572\\protocol\\training_pool_01\\case141_3min_final_pool.json",
+      "file": "artifacts/fe8e248d1b85729e039f13639cd5f52664df8a86812d16bd25c83d03cf774a2f.json",
+      "sha256": "fe8e248d1b85729e039f13639cd5f52664df8a86812d16bd25c83d03cf774a2f",
+      "bytes": 1036289
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "source": "all 30 fixed-budget workflow development reports",
+  "completed_runs": 30,
+  "training_steps_per_run": 4800,
+  "total_process_wall_seconds": 20044.79282859998,
+  "formal_core_runs": 160,
+  "formal_steps_per_run": 240000,
+  "formal_total_training_steps": 38400000,
+  "formal_evaluation_jobs": 3132,
+  "planned_snapshots_per_evaluation": 14400,
+  "runtime_scope": "measured short development end-to-end, including IO/validation/concurrent load",
+  "exact_completion_time_not_predicted": true
+}

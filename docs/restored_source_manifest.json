@@ -1,0 +1,312 @@
+[
+  {
+    "path": "agents/mlp_agent.py",
+    "source": "Accepted supplementary material: source_snapshots/training.zip",
+    "sha256": "357cbf241caaf76630f90392e4526db2adc40588eaa680976d46bacc38086831"
+  },
+  {
+    "path": "agents/mlp_agent_gaussian.py",
+    "source": "Accepted supplementary material: source_snapshots/training.zip",
+    "sha256": "aa303eb4d2c5d9900faadebbd26067d0f53bf92fa5ddc6e5d0735e91f7cf0faa"
+  },
+  {
+    "path": "agents/rnn_agent.py",
+    "source": "Accepted supplementary material: source_snapshots/training.zip",
+    "sha256": "8019b8656b588d72e4c22fe07d942c6c606768b72f5d1296cc1e9adf412c387d"
+  },
+  {
+    "path": "agents/rnn_agent_gaussian.py",
+    "source": "Accepted supplementary material: source_snapshots/training.zip",
+    "sha256": "77aec76c1be1cd5f065978d27a9463c0439b10a1fe73b12f9cdaf1f1bd67b615"
+  },
+  {
+    "path": "critics/maac_critic.py",
+    "source": "Accepted supplementary material: source_snapshots/training.zip",
+    "sha256": "e6dfaadf8a3f5ab1f306d4a583eb876b0a6e70a85aa11310ba23fb9fcec21bf8"
+  },
+  {
+    "path": "critics/mlp_critic.py",
+    "source": "Accepted supplementary material: source_snapshots/training.zip",
+    "sha256": "0e921d5a3fe4419dfa1112ac76e542c1583d2992144b1f1f9d01532f0e243909"
+  },
+  {
+    "path": "critics/qmix.py",
+    "source": "Accepted supplementary material: source_snapshots/training.zip",
+    "sha256": "ff0fce1f9deb16b15a1b03cba5a6e343111df9c4b7f692b16dbbc1bf55ef0be7"
+  },
+  {
+    "path": "critics/rnn_critic.py",
+    "source": "Accepted supplementary material: source_snapshots/training.zip",
+    "sha256": "d17605c3e4147b8132b675104ff6040f91fad42faa2bb347b14aa5015f517393"
+  },
+  {
+    "path": "environments/multiagentenv.py",
+    "source": "Accepted supplementary material: source_snapshots/training.zip",
+    "sha256": "1bc53e988fcc12a715b002d030640bb88ee13a73ec495a38b7e052110ddb0edb"
+  },
+  {
+    "path": "args/default.yaml",
+    "source": "Accepted supplementary material: source_snapshots/training.zip",
+    "sha256": "e823004a2ffc0a66ef7130271e84e06838cdfeb3d8bf02ce1a5ada83b8c7d585"
+  },
+  {
+    "path": "args/env_args/var_voltage_control.yaml",
+    "source": "Accepted supplementary material: source_snapshots/training.zip",
+    "sha256": "e9a283eb3df58f2fa3ead3db9fb056700934340d95567122dfdbde5a5828c3ef"
+  },
+  {
+    "path": "experiments/run_revision_pilot.py",
+    "source": "Accepted supplementary material: source_snapshots/training.zip",
+    "sha256": "fc6b49b2e77ae3d89f9abdc08989e46af179fffd1f63c0074ac25dfeccf028fd"
+  },
+  {
+    "path": "experiments/revision_training_environment.py",
+    "source": "Accepted supplementary material: source_snapshots/training.zip",
+    "sha256": "6b67f5a9fa1f2ab19b06e9dc8c0d700ff73ccf26a65feb4b985ad65ced02290c"
+  },
+  {
+    "path": "experiments/revision_scenario_pool.py",
+    "source": "Accepted supplementary material: source_snapshots/training.zip",
+    "sha256": "7394df02a4fb6ba2a250f5401dfa0e10b282dc6e78f38c92d772b7bce9e82386"
+  },
+  {
+    "path": "experiments/revision_checkpointing.py",
+    "source": "Accepted supplementary material: source_snapshots/training.zip",
+    "sha256": "63b0643973eadd835949d378f71142020a4fd00607330526a9835efe79bc72b1"
+  },
+  {
+    "path": "experiments/revision_run_plan.py",
+    "source": "Accepted supplementary material: source_snapshots/training.zip",
+    "sha256": "8bac118fdf3fe5f5526d1969b3600da76770457d722ed34d9bd7c0224e5354dc"
+  },
+  {
+    "path": "experiments/revision_provenance.py",
+    "source": "Accepted supplementary material: source_snapshots/training.zip",
+    "sha256": "1d9f55479c4c7287f134818c869bb3d08a9a2853d31ad05060f46a9e1a6ccafb"
+  },
+  {
+    "path": "experiments/run_q1_ml_compare.py",
+    "source": "Accepted supplementary material: source_snapshots/training.zip",
+    "sha256": "bb156997158138b2d2f8e6de43f7b7f48681d094b0e6ea2c1c7a50f38a1cc063"
+  },
+  {
+    "path": "experiments/risk_aware_checkpointing.py",
+    "source": "Accepted supplementary material: source_snapshots/training.zip",
+    "sha256": "f1d7d38f94c3c2579b9089ac731b47feaee7f7fb0129224a657e8a77a2ed52a3"
+  },
+  {
+    "path": "experiments/risk_aware_protocol.py",
+    "source": "Accepted supplementary material: source_snapshots/training.zip",
+    "sha256": "b748d6100aabec539ed17910640885f6df87b8d8365ea9d592d9a709a0f711db"
+  },
+  {
+    "path": "experiments/revision_validation_selection.py",
+    "source": "Accepted supplementary material: source_snapshots/training.zip",
+    "sha256": "ecf20ac77f5234d7cafa435f6d63d515bba294c1b3c519dc6cc3d47b880fa4df"
+  },
+  {
+    "path": "experiments/analyze_budget_diagnostic.py",
+    "source": "Preserved research source; no source edits",
+    "sha256": "48379ea7fd3d1ce81da675d891387da5a37e1257e14149f46b08ec66113ba237"
+  },
+  {
+    "path": "experiments/audit_ir_crpc_submission_v2.py",
+    "source": "Preserved research source; no source edits",
+    "sha256": "0bdf73c43b6d8ca7e42cacdb6f8107a7167301c7680bf8be5357ced87f0fe332"
+  },
+  {
+    "path": "experiments/dispatch_revision_training.py",
+    "source": "Preserved research source; no source edits",
+    "sha256": "4fe79900f6ec73542081df91621caebf22b0c6871c2facf33a1df1e97d094bc0"
+  },
+  {
+    "path": "experiments/ir_crpc_submission_v2.py",
+    "source": "Preserved research source; no source edits",
+    "sha256": "be4bf5aec3b6e1b8cb73e5374cfe88500feb4b6a161d31035310a5c43ed82ae3"
+  },
+  {
+    "path": "experiments/paper_evidence.py",
+    "source": "Preserved research source; no source edits",
+    "sha256": "140e36a33ffd23f416eeeb228e56ca4b7197ddad4d44bc296a47d39836d25b9b"
+  },
+  {
+    "path": "experiments/plot_complete_paper_figures.py",
+    "source": "Preserved research source; no source edits",
+    "sha256": "4658608cf3652c73457aac85ea936917a183443384c633ebd5bb72c7827fc392"
+  },
+  {
+    "path": "experiments/plot_multiseed_paper_figures.py",
+    "source": "Preserved research source; no source edits",
+    "sha256": "dd97636882d266cee6b90cc41da3c8f3fe6415b516cc95ebf65a3a08936c686a"
+  },
+  {
+    "path": "experiments/recreate_three_panel_scatter.py",
+    "source": "Preserved research source; no source edits",
+    "sha256": "828870632c31ac90625082439135873d8d597acdf50afd2ff24d36b90a3e9ff8"
+  },
+  {
+    "path": "experiments/revision_archive.py",
+    "source": "Preserved research source; no source edits",
+    "sha256": "db8c6552203d2f5ee02d1a9b11bd7112cc8ebd911baca3838e54e5000bc9a07e"
+  },
+  {
+    "path": "experiments/revision_benchmark.py",
+    "source": "Preserved research source; no source edits",
+    "sha256": "3f52d06fb18cf8fd09820468dd9e979a048f0bd43236aafe746de98e3acdbfdb"
+  },
+  {
+    "path": "experiments/revision_development_queue.py",
+    "source": "Preserved research source; no source edits",
+    "sha256": "8b2938396d181fafb95d05d5cc1fd32bf25dc45e752678d527e410fab675a672"
+  },
+  {
+    "path": "experiments/revision_diagnostics.py",
+    "source": "Preserved research source; no source edits",
+    "sha256": "823d8db635f1c473fe5a41504980c9d775049485110d4eec0887d84dea954a58"
+  },
+  {
+    "path": "experiments/revision_evaluation.py",
+    "source": "Preserved research source; no source edits",
+    "sha256": "5d619bac42f373bcd8d134f97173b499fd490b6759bc3373095e5e77ca63607a"
+  },
+  {
+    "path": "experiments/revision_evaluation_queue.py",
+    "source": "Preserved research source; no source edits",
+    "sha256": "8e7a64cb68a6a21be0258bc89ff6338438259cd90c1819a9aa4a58461b6ebb92"
+  },
+  {
+    "path": "experiments/revision_execution_status.py",
+    "source": "Preserved research source; no source edits",
+    "sha256": "9205ee63085c3eaaceb991b0b11eea0285217fa97d08d45bb648e0bc821c3fa8"
+  },
+  {
+    "path": "experiments/revision_failure_accounting.py",
+    "source": "Preserved research source; no source edits",
+    "sha256": "818e40c81b782a836179f4d2447764fcaf65d9353d0a46aeda2294a79506b3dd"
+  },
+  {
+    "path": "experiments/revision_live_file_reader.py",
+    "source": "Preserved research source; no source edits",
+    "sha256": "6fa261d6bce694755e2a5a3b545b4a229c83a882c338c5884ff96a7b1410fab5"
+  },
+  {
+    "path": "experiments/revision_logging_migration.py",
+    "source": "Preserved research source; no source edits",
+    "sha256": "0be5ecb9252c91b2efb24e3e4494e8be50ebfb2cf3f3e46f3c142e412c1012f4"
+  },
+  {
+    "path": "experiments/revision_pv_count_check.py",
+    "source": "Preserved research source; no source edits",
+    "sha256": "55f24d2371e7eeec732880a49395ee77146ee6d2f524f850b435212bb3c96e51"
+  },
+  {
+    "path": "experiments/revision_pv_count_checkpoint_check.py",
+    "source": "Preserved research source; no source edits",
+    "sha256": "62a25c41a547be530c6b5762297f0f3ce2dbd72064e41473bfa6334d207a707e"
+  },
+  {
+    "path": "experiments/revision_pv_count_environment.py",
+    "source": "Preserved research source; no source edits",
+    "sha256": "7ce96e9fa4e0273cfdf2f562f5632fc8f9292ec6434a336a41ace64fbbc1f81d"
+  },
+  {
+    "path": "experiments/revision_pv_count_evaluation.py",
+    "source": "Preserved research source; no source edits",
+    "sha256": "cfa7f3e4a7666e2bb9360d861cbb161422253ff5b20c6a468110bc405dd64389"
+  },
+  {
+    "path": "experiments/revision_pv_count_export.py",
+    "source": "Preserved research source; no source edits",
+    "sha256": "568196fb840579c2542fc5ca8e481e8b61fd9b5c9229d24a03e3fc6885f055dc"
+  },
+  {
+    "path": "experiments/revision_pv_count_pipeline.py",
+    "source": "Preserved research source; no source edits",
+    "sha256": "796aa10f14ef931c6661d0f125d55a427045e6330e6d33dff757e35b36d137d7"
+  },
+  {
+    "path": "experiments/revision_pv_count_plan.py",
+    "source": "Preserved research source; no source edits",
+    "sha256": "806fcce49e35e08141d98cdd4672223a992c0224fa660b8c052e39bbfd6ebf9c"
+  },
+  {
+    "path": "experiments/revision_pv_count_queue.py",
+    "source": "Preserved research source; no source edits",
+    "sha256": "8da16ed31a9653c7f2f5ceaf728d3dd8abef72b538731bb04dde0fdc7ce4f4fb"
+  },
+  {
+    "path": "experiments/revision_pv_count_reporting.py",
+    "source": "Preserved research source; no source edits",
+    "sha256": "6963db0d6045e6a656605d5c967dd6d8e4086334d58a45600fa443c05c02b801"
+  },
+  {
+    "path": "experiments/revision_pv_layouts.py",
+    "source": "Preserved research source; no source edits",
+    "sha256": "2cd0f50311734f0d9445c176f776149111f826984385a89a1200dc49feb7deb0"
+  },
+  {
+    "path": "experiments/revision_statistics.py",
+    "source": "Preserved research source; no source edits",
+    "sha256": "6fca4b6030c28cddfe39bb472e95896231b7053a0b2a3f84a14892e17880d52a"
+  },
+  {
+    "path": "experiments/revision_stress_statistics.py",
+    "source": "Preserved research source; no source edits",
+    "sha256": "4a73f03eb3b9d76833a26dd0a923148ae3b5aca2fe0d5083c3e1577bf0db6e2a"
+  },
+  {
+    "path": "experiments/revision_traditional_benchmark.py",
+    "source": "Preserved research source; no source edits",
+    "sha256": "93b51780056ff29a7bf01314f90035400244ed2da8f9f2377c629ab07e59ad2f"
+  },
+  {
+    "path": "experiments/run_paired_fixed_test_risk_scan.py",
+    "source": "Preserved research source; no source edits",
+    "sha256": "e0c9af616211ea7a7aecba1b698c5520b42f47534361abf6ca0b2c0101633837"
+  },
+  {
+    "path": "experiments/run_q1_fixed_test_traditional_baselines.py",
+    "source": "Preserved research source; no source edits",
+    "sha256": "594f378eac3cd3fc8c1540d7b3442f5f7f67ed2c12c847c1ef48554b8acb7bf4"
+  },
+  {
+    "path": "experiments/run_revision_pv_count_training.py",
+    "source": "Preserved research source; no source edits",
+    "sha256": "b864da7a525a608b88b44f4f5bfb04ff59be790f9368f3fd89b7a329165ca748"
+  },
+  {
+    "path": "experiments/run_revision_resume_integration.py",
+    "source": "Preserved research source; no source edits",
+    "sha256": "af08132253013528574b6b035cf36c33b859f9ff73f9a40bddf3d1348472a51a"
+  },
+  {
+    "path": "experiments/submission_provenance.py",
+    "source": "Preserved research source; no source edits",
+    "sha256": "1500706ec03635f1ccdd802d7d5e758f2d8e9853b97fc24c056b8e656c7a4081"
+  },
+  {
+    "path": "experiments/traditional_action_limits.py",
+    "source": "Preserved research source; no source edits",
+    "sha256": "bbfb168e321830afc03e5fda570424cd4d1e6b891ef1c58d6f8f4954e162068e"
+  },
+  {
+    "path": "manuscript_revision/revision_fair_q_selection.py",
+    "source": "Preserved research source; no source edits",
+    "sha256": "29752db26ac9d514fee8c6190e7f0a71285d65dc3fd59df106729712efa8d282"
+  },
+  {
+    "path": "manuscript_revision/revision_results_report.py",
+    "source": "Preserved research source; no source edits",
+    "sha256": "edbb3e586e59c39343725bfb90ebc9a9ccd79fd2f08f72fab2b18f24964d9af8"
+  },
+  {
+    "path": "LICENSE",
+    "source": "MAPDN upstream MIT license retained verbatim",
+    "sha256": "8a7a4c2a2b138b3f6eab86f5c11be6ef2e4cca1f9c6455230f7fe6310d8c1fa9"
+  },
+  {
+    "path": "manuscript_revision/revision_training_logs.py",
+    "source": "Preserved research source; no source edits",
+    "sha256": "9982a76d7e1a70e5af729ea159034b67d99bb4c7935c4936d29da438d079aa47"
+  }
+]

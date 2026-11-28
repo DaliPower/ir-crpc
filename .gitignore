@@ -1,0 +1,22 @@
+# Local Python caches and test output
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.coverage
+htmlcov/
+.venv/
+venv/
+
+# Prepared reproduction runtime, datasets, training outputs and checkpoints
+/exp/
+/data/case*_3min_final/*.csv
+/environments/var_voltage_control/data/
+*.pt
+*.pth
+*.log
+
+# Local editor state
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

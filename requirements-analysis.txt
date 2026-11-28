@@ -1,0 +1,4 @@
+# Optional converter-dynamics and continuation analysis.
+# Install together with the main requirements.txt.
+# The archived study used Python 3.10 and ANDES 1.10.1.
+andes==1.10.1

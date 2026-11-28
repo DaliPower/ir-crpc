@@ -1,0 +1,4 @@
+# Preserve evidence bytes: frozen SHA-256 values include line endings.
+reproduction/original_formal_plan.json -text
+reproduction/artifacts/** -text
+reproduction/training.zip -text
